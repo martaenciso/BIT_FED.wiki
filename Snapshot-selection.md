@@ -6,7 +6,9 @@ BIT_FED relies on the effective sampling of the configurational space accessible
 
 # Selection of relevant bins
 
-Some of these snapshots will be selected as starting points for the next epoch. This selection can be done in three different ways (selected by the user at the beginning of the BIT_FED simulation):
+Some of the snapshots collected in one epoch will be selected as starting points for the next epoch.
+
+This selection can be done in three different ways (selected by the user at the beginning of the BIT_FED simulation):
 
 1. Randomly chosen starting configurations from all the snapshots generated in the previous epoch.
 
