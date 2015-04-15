@@ -8,11 +8,11 @@ BIT_FED relies on the effective sampling of the configurational space accessible
 
 Some of the snapshots collected in one epoch will be selected as starting points for the next epoch. This selection can be done in three different ways (selected by the user at the beginning of the BIT_FED simulation):
 
-1. Randomly chosen starting configurations from all the snapshots generated in the previous epoch.
+1. _cas=0_: Randomly chosen starting configurations from all the snapshots generated in the previous epoch.
 
-2. Randomly chosen starting configurations from snapshots lying the most populated bins (the user can select the number of bins that should be considered there).
+2. _cas=1_: Randomly chosen starting configurations from snapshots lying the most populated bins (the user can select the number of bins that should be considered there).
 
-3. Randomly chosen starting configurations from snapshots lying the least populated bins (again, the user can select the number of bins that should be considered there).
+3. _cas=2_: Randomly chosen starting configurations from snapshots lying the least populated bins (again, the user can select the number of bins that should be considered there).
 
 Although any option is valid and can be selected through the variable _cas_ in the **BIT_FED.sh** script (currently called swarm.sh), most of the results we have produced have used option (2).
 
