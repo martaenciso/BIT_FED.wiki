@@ -1,0 +1,1 @@
+One of the key aspects of BIT_FED compared to other 
