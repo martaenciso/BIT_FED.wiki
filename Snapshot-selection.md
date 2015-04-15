@@ -1,4 +1,4 @@
-One of the key aspects of BIT_FED compared to other swarm methods is how the snapshots that will be re-launched are selected. BIT_FED uses a completely automated procedure based on the relative probabilities of the observed configurations. In addition, it includes a number of stop criteria to end the simulation once the sampling is sufficiently extensive (click here for more information).
+One of the key aspects of BIT_FED compared to other swarm methods is how the snapshots that will be re-launched are selected. BIT_FED uses a completely automated procedure based on the relative probabilities of the observed configurations. In addition, it includes a number of stop criteria to end the simulation once the sampling is sufficiently extensive (click [here](https://github.com/martaenciso/BIT_FED/wiki/Termination-of-a-BIT_FED-run) for more information).
 
 In each epoch, several snapshots are collected throughout the simulations. Then, these snapshots are clustered according to the relevant collective variables (in the case of deca-alanine, radius of gyration and helical content) in a number of bins.
 
