@@ -1,5 +1,9 @@
-1. Rationale behind trajectory reconstruction
-2. How BIT_FED does it:
-     * Identify where each snapshot comes from (**trajectory_reconstruction.f90**)
-     * Concatenate *colvars.traj and *.dcd files
-3. Important conclusions to bear in mind (what reconstructing trajectories actually means)
+Swarm trajectories run for very short periods of time and new ones are relaunched, hoping to explore the whole conformational space in a fast and thorough way. Keeping track of how a certain configuration has evolved along the different epochs is important in order to analyse the complete final results.
+
+This task, called **trajectory reconstruction** in BIT_FED, is carried out by the script **reconstruction.sh** and is composed by the following steps:
+
+1. Identification of parent snapshots: the script calls the FORTRAN program **trajectory_reconstruction.f90**, which reads the _chosen_from_epochN.out_ files generated along the simulation run and identifies which snapshots from a previous epoch were used as parents for the subsequent epoch. Keep in mind that several copies of each parent are started in the following epoch (check the **Simulation flow** page in this wiki for further details). The snapshot sequence of all possible trajectories longer than a certain value (chosen by the user) is then stored in files called _trajectory_t_c.txt_, where _t_ is the time length of the reconstructed trajectory (in picoseconds) and _c_ is an identification number of that trajectory.
+
+2. Creation of reconstructed files: once the sequence has been identified, the script cuts and pastes the appropriate information into reconstructed _dcd_ files, that store the tridimensional trajectory files, and _colvars.traj_ files, which hold the collective variables for each snapshot.
+
+The reconstructed trajectories show how an initial configuration has evolved and explored different conformations along the BIT_FED run. Besides, they are used in subsequent analysis such as free energy calculations (insert link).
