@@ -1,0 +1,3 @@
+Free energy calculations are one of the ultimate aims of enhanced sampling techniques such as BIT_FED. In this case, it relies on the MSM matrices (click [here](https://github.com/martaenciso/BIT_FED/wiki/Construction-of-the-MSM-matrix) for more information on how MSM matrices are calculated in BIT_FED). 
+
+The free energy calculation is calculated in BIT_FED using the [free energy utility](https://github.com/scottgigante/SWEN20030/tree/master/FreeEnergyUtility) coded by [Scott A. Gigante](https://github.com/scottgigante). We refer to its documentation for a detailed description of its algorithm.
