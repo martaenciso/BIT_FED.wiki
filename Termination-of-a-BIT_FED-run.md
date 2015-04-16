@@ -1,6 +1,4 @@
-# Why automatic ending is cool
-
-Elimination of user subjectivity & consistent criteria
+A major problem of most current swarm techniques is the difficulty to detect when correct sampling has been achieved. BIT_FED uses a completely automatic procedure, reducing in this way the subjectivity of the method.
 
 # How BIT_FED works
 
@@ -14,4 +12,4 @@ In order to explain how BIT_FED works, we will use an example with _cas_=1 (sele
 
 2. In the first epochs, step 1 is carried out without further issues, always updating the files _visited.txt_ and _launched.txt_. As the BIT_FED run continues, there may be no snapshots left after meeting the aforementioned criteria (for instance, if all the runs end in a local minimum already explored). In this case, the new snapshots are selected from those present in _visited.txt_ and not in _launched.txt_ (ie. BIT_FED recovers previously reached states not already spawned from).
 
-3. If there are no new snapshots in _visited.txt_, **SelectSnapshots** prints the flag "STOP: Sampling is now complete". This flag is read by **BIT_FED.sh**, which terminates the simulation.
+3. When the situation in step 2 happens but there are no new snapshots in _visited.txt_, **SelectSnapshots** prints the flag "STOP: Sampling is now complete". This flag is read by **BIT_FED.sh**, which terminates the simulation.
