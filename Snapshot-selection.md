@@ -24,6 +24,4 @@ The **BIT_FED.sh** script calls the FORTRAN program SelectSnapshots.f90 for this
 
 # Treatment of already visited bins
 
-One of the perils of any searching method is to get trapped in local minima. One way to avoid this in BIT_FED is not to allow to spawn from each bin more than once. This is easily done thanks to the file _launched.txt_.
-
-This option can be activated or deactivatd by the user through the variable _forever_ in the **BIT_FED.sh** script.
+One of the perils of any searching method is to get trapped in local minima. One way to avoid this in BIT_FED is not to allow to spawn from each bin more than once. This option can be activated or deactivatd by the user through the variable _forever_ in the **BIT_FED.sh** script.
