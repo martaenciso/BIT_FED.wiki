@@ -6,7 +6,7 @@ BIT_FED relies on the effective sampling of the configurational space accessible
 
 # Selection of relevant bins
 
-Some of the snapshots collected in one epoch will be selected as starting points for the next epoch. This selection can be done in three different ways (selected by the user at the beginning of the BIT_FED simulation through the _cas_ variable in **BIT_FED.sh** script):
+Some of the snapshots collected in one epoch will be selected as starting points for the next epoch. This selection can be done in three different ways (selected by the user at the beginning of the BIT_FED simulation through the _cas_ variable in the **BIT_FED.sh** script):
 
 1. _cas=0_: Randomly chosen starting configurations from all the snapshots generated in the previous epoch.
 
