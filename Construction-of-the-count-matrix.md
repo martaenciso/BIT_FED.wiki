@@ -1,0 +1,3 @@
+A count matrix stores the information about the number of times that a configuration in bin _i_ en in in _j_ after a certain time called _lag_ _time_. This matrix is needed to build the transition matrix, key to build the Markov State Model that will produce the free energy results of BIT_FED.
+
+The count matrix is calculated within the **BIT_FED_analysis.sh** script, described [here](https://github.com/martaenciso/BIT_FED/wiki/How-to-analyse-a-BIT_FED-run). It uses the reconstructed [trajectory files](https://github.com/martaenciso/BIT_FED/wiki/Trajectory-reconstruction) and an [optimal lag time](https://github.com/martaenciso/BIT_FED/wiki/Identification-of-the-optimal-lagtime).
