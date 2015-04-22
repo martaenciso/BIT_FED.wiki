@@ -1,1 +1,0 @@
-BIT_FED will automatically stop when it finds no more allowed bins to spawn from. Then, the **BIT_FED_run.sh** script will clean up temporary files and leave the rest intact. Meaningful information can be extracted using the script **BIT_FED_analysis.sh**, which is described here.
